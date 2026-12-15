@@ -58,8 +58,9 @@ to every possible feedback-error distribution.
 ## Assets and Dependencies
 
 The paper and paper figures belong to their respective authors. No license to
-the research artifacts is implied by this website scaffold. The Microsoft
-wordmark is deliberately not included.
+the research artifacts is implied by this website scaffold. The author affiliation
+uses the Microsoft symbol from Microsoft's
+[website logo asset](https://uhf.microsoft.com/images/microsoft/RE1Mu3b.png).
 
 Icons use a locally bundled copy of Lucide 0.468.0, licensed under ISC.
 Its license is included in `assets/vendor/LUCIDE-LICENSE.txt`.
