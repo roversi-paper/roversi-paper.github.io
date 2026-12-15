@@ -5,9 +5,9 @@ analytics service, or runtime package installation is required.
 
 ## Local Preview
 
-Open `index.html` directly in a browser. Images, figures, scripts, styles, and
-the paper use relative paths, including when the site is hosted under a GitHub
-Pages repository subpath.
+Open `index.html` directly in a browser. Images, figures, scripts, and styles
+use relative paths, including when the site is hosted under a GitHub Pages
+repository subpath.
 
 ## GitHub Pages
 
@@ -25,8 +25,8 @@ hosting if you later choose to remove the custom deployment workflow.
 
 ## Before Publishing
 
-- `assets/RoVeRSI.pdf` is a snapshot compiled from the local manuscript.
-  Review it and replace it with the version intended for public release.
+- No paper PDF is bundled. Leave `paperUrl` empty until the paper is available
+  on arXiv; the paper links remain disabled until a URL is configured.
 - Confirm author order, author notes, affiliation, contact email, and results.
 - Set the public source-code URL in `site.config.js` when available. Until
   then, the Code link is explicitly marked as coming soon and is disabled.
@@ -43,7 +43,7 @@ hosting if you later choose to remove the custom deployment workflow.
 | `styles.css` | Layout, typography, colors, dark theme, responsive rules |
 | `app.js` | Dataset selection, bars, ablations, stage tabs, figure dialog, copy |
 | `site.config.js` | Public paper, code, arXiv and contact links |
-| `assets/` | Paper and figures, rendered from the current manuscript |
+| `assets/` | Figures rendered from the manuscript and bundled icons |
 
 Interactive main-result and ablation values are in `app.js`; the complete
 main-results table is in `index.html`. Keep these aligned with the manuscript.

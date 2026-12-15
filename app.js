@@ -46,7 +46,21 @@
   };
 
   document.querySelectorAll("[data-paper-link]").forEach((link) => {
-    if (config.paperUrl) link.href = config.paperUrl;
+    if (config.paperUrl) {
+      link.href = config.paperUrl;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.removeAttribute("aria-disabled");
+      link.removeAttribute("tabindex");
+      link.removeAttribute("title");
+    } else {
+      link.removeAttribute("href");
+      link.removeAttribute("target");
+      link.removeAttribute("rel");
+      link.setAttribute("aria-disabled", "true");
+      link.setAttribute("tabindex", "-1");
+      link.title = "Paper link coming soon";
+    }
   });
   document.querySelectorAll("[data-contact-link]").forEach((link) => {
     if (config.contactEmail) link.href = `mailto:${config.contactEmail}`;
