@@ -83,7 +83,7 @@ h1 { margin-bottom: 23px; }
 .authors { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px 18px; max-width: 940px; margin-inline: auto; font-size: 15px; }
 sup { font-size: 10px; line-height: 0; vertical-align: super; margin-left: 2px; }
 .author-notes { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 18px; font-size: 11px; color: var(--muted); margin: 10px 0 25px; }
-.author-notes > span:first-child { color: var(--ink); font-weight: 600; }
+.author-notes > span:first-child { width: 100%; color: var(--ink); font-weight: 600; }
 .paper-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .button { display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding: 10px 16px; min-height: 43px; border: 1px solid transparent; border-radius: 5px; font-size: 13px; font-weight: 600; transition: background 150ms, border-color 150ms; }
 .button svg { width: 16px; height: 16px; flex-shrink: 0; }
@@ -265,7 +265,6 @@ body.dialog-open { overflow: hidden; }
   .paper-title { font-size: 25px; line-height: 1.35; }
   .authors { font-size: 13px; gap: 4px 13px; }
   .author-notes { font-size: 10px; gap: 5px 12px; }
-  .author-notes > span:first-child { width: 100%; }
   .button { padding: 9px 12px; font-size: 12px; }
   .coming-soon { font-size: 9px; }
   .masthead-takeaway { font-size: 16px; line-height: 1.8; }
